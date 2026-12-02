@@ -6,6 +6,14 @@
   <title>Page Not Found | The Smith Dobrowsky Team</title>
   <meta name="description" content="The requested page could not be found." />
   <meta name="robots" content="noindex,follow" />
+  <script>
+    // GitHub Pages paths are case-sensitive, so /Insight or /Local-Insight.html would 404.
+    // Retry the lowercase path once (keeps ?utm_ tags and #sections). No loop: a lowercase miss stays here.
+    (function () {
+      var p = location.pathname, lower = p.toLowerCase();
+      if (p !== lower) location.replace(lower + location.search + location.hash);
+    })();
+  </script>
   <meta name="theme-color" content="#08182e" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
