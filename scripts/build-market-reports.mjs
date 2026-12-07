@@ -498,8 +498,9 @@ if (args[0] === '--import') {
     console.log(`Updated ${monthLabel(ym)} from local-insight.html`);
   }
 }
-// Only the newest MAX_EDITIONS are kept (older report pages are deleted and dropped from the sitemap).
-const MAX_EDITIONS = 1;
+// Every edition is kept: each month's report pages stay live as a permanent archive (SEO).
+// Set a number here only to deliberately prune old reports (their pages are deleted and dropped from the sitemap).
+const MAX_EDITIONS = Infinity;
 const dropped = data.editions.slice(0, Math.max(0, data.editions.length - MAX_EDITIONS));
 data.editions = data.editions.slice(-MAX_EDITIONS);
 await writeFile(DATA_FILE, JSON.stringify(data, null, 2) + '\n');
