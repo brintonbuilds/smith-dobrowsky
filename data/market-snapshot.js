@@ -4,19 +4,19 @@
   Keep each note to 1-2 sentences. Save, and the homepage map updates.
 */
 window.MARKET_SNAPSHOT = {
-  month: "November 2026",
+  month: "December 2026",
   communities: {
     burlington: {
-      score: 53,
+      score: 55,
       headline: "Balanced Market",
       sublabel: "Mixed conditions, slightly favouring sellers",
-      note: "Detached prices rose 4.0% and inventory fell 18.3% while sales eased, keeping Burlington balanced with firmer detached prices and a softer condo market."
+      note: "Sales rose 4.1% and inventory fell 14.9%. Detached prices are up 3.6% while condo prices are lower, keeping Burlington balanced with a slight seller lean."
     },
     hamilton: {
       score: 45,
       headline: "Balanced Market",
-      sublabel: "Slightly favouring buyers",
-      note: "Sales and prices were lower in both property types, but reduced inventory is helping keep Hamilton balanced, slightly favouring buyers."
+      sublabel: "Mixed conditions, slightly favouring buyers",
+      note: "Sales are down from last year, but lower inventory and faster sales are keeping Hamilton balanced, slightly favouring buyers."
     }
   }
 };
