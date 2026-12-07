@@ -1,14 +1,228 @@
 {
   "editions": [
     {
-      "month": "2026-11",
+      "month": "2026-12",
       "cities": {
         "burlington": {
-          "tagline": "Sales eased compared to last year, but prices for detached homes are higher and supply is tighter, keeping Burlington in a balanced market with mixed conditions.",
-          "score": 53,
+          "tagline": "Sales rose and supply tightened compared to last year. Detached prices are higher, condo prices are lower, and Burlington remains balanced.",
+          "score": 55,
           "label": "Balanced Market",
           "sublabel": "Mixed conditions, slightly favouring sellers",
-          "note": "Detached sales eased 10.1% while inventory fell 18.3% &mdash; a balanced market with firmer detached prices.",
+          "note": "Sales rose 4.1% and inventory fell 14.9%, nudging Burlington to 55: balanced, with a slight seller lean.",
+          "signals": [
+            {
+              "dir": "down",
+              "arrow": "&darr;",
+              "name": "Inventory",
+              "status": "Tightening"
+            },
+            {
+              "dir": "up",
+              "arrow": "&uarr;",
+              "name": "Demand",
+              "status": "Improving"
+            },
+            {
+              "dir": "flat",
+              "arrow": "&harr;",
+              "name": "Prices",
+              "status": "Mixed"
+            },
+            {
+              "dir": "up",
+              "arrow": "&uarr;",
+              "name": "Competition",
+              "status": "Firming"
+            }
+          ],
+          "buying": {
+            "headline": "Detached homes are moving faster. Condo buyers have the better pricing.",
+            "body": "The detached median rose 3.6% to $1,187,500 and homes sold in 34 days, 24.4% faster than last year. The townhouse and condo median fell 9.0% to $632,500, while condo sales rose 11.9%.",
+            "list": [
+              [
+                "Best opportunity",
+                "Townhouse / condo prices, down 9.0%"
+              ],
+              [
+                "Watch",
+                "Detached inventory down 16.2%"
+              ],
+              [
+                "Geoff&rsquo;s advice",
+                "Be ready to move quickly on well-priced detached homes"
+              ]
+            ]
+          },
+          "selling": {
+            "headline": "Detached sellers have the edge. Condo sellers need sharp pricing.",
+            "body": "Detached supply is tight at 2.6 months and prices rose 3.6%, but sellers received 96.0% of list price, down 2.0%. Townhouse and condo sales rose 11.9%, yet the median fell 9.0% to $632,500.",
+            "list": [
+              [
+                "Strongest advantage",
+                "Tight detached supply at 2.6 months"
+              ],
+              [
+                "Watch",
+                "Lower sale-to-list ratios and condo prices"
+              ],
+              [
+                "Geoff&rsquo;s advice",
+                "Price to the market from day one"
+              ]
+            ]
+          },
+          "analysis": [
+            "November detached sales eased 3.2% to 60 versus November 2025 while inventory fell 16.2%, and the detached median rose 3.6% to $1,187,500 with homes selling in 34 days. Townhouse and condo sales rose 11.9% to 66, with a median of $632,500 (down 9.0%) and 41 days on market. Months of supply are 2.6 for detached and 3.5 for townhouse and condo."
+          ],
+          "tables": [
+            {
+              "label": "Detached",
+              "rows": [
+                [
+                  "Median sale price",
+                  "$1,187,500"
+                ],
+                [
+                  "Median price change",
+                  "+3.6%"
+                ],
+                [
+                  "Sales",
+                  "60"
+                ],
+                [
+                  "Sales change",
+                  "&minus;3.2%"
+                ],
+                [
+                  "Months of inventory",
+                  "2.6"
+                ],
+                [
+                  "Months of inventory change",
+                  "&minus;13.3%"
+                ],
+                [
+                  "Average price",
+                  "$1,326,176"
+                ],
+                [
+                  "Average price change",
+                  "+1.8%"
+                ],
+                [
+                  "New listings",
+                  "124"
+                ],
+                [
+                  "New listings change",
+                  "+25.3%"
+                ],
+                [
+                  "Inventory",
+                  "227"
+                ],
+                [
+                  "Inventory change",
+                  "&minus;16.2%"
+                ],
+                [
+                  "Days on market",
+                  "34"
+                ],
+                [
+                  "Days-on-market change",
+                  "&minus;24.4%"
+                ],
+                [
+                  "% of list price received",
+                  "96.0%"
+                ],
+                [
+                  "List-price-received change",
+                  "&minus;2.0%"
+                ]
+              ]
+            },
+            {
+              "label": "Condo / Townhome",
+              "rows": [
+                [
+                  "Median sale price",
+                  "$632,500"
+                ],
+                [
+                  "Median price change",
+                  "&minus;9.0%"
+                ],
+                [
+                  "Sales",
+                  "66"
+                ],
+                [
+                  "Sales change",
+                  "+11.9%"
+                ],
+                [
+                  "Months of inventory",
+                  "3.5"
+                ],
+                [
+                  "Months of inventory change",
+                  "&minus;12.5%"
+                ],
+                [
+                  "Average price",
+                  "$661,011"
+                ],
+                [
+                  "Average price change",
+                  "&minus;7.0%"
+                ],
+                [
+                  "New listings",
+                  "108"
+                ],
+                [
+                  "New listings change",
+                  "&minus;18.8%"
+                ],
+                [
+                  "Inventory",
+                  "271"
+                ],
+                [
+                  "Inventory change",
+                  "&minus;13.7%"
+                ],
+                [
+                  "Days on market",
+                  "41"
+                ],
+                [
+                  "Days-on-market change",
+                  "&minus;6.8%"
+                ],
+                [
+                  "% of list price received",
+                  "97.1%"
+                ],
+                [
+                  "List-price-received change",
+                  "&minus;0.5%"
+                ]
+              ]
+            }
+          ],
+          "backdrop": "Based on November 2026 activity &middot; ITSO data current December 2, 2026 &middot; Bank of Canada policy rate at 2.50% (October 28, 2026) &middot; October 2026 inflation 3.1% year over year &middot; November 2026 unemployment 6.4% &middot; Local data compares November 2026 with November 2025 &middot; Percent changes are calculated using rounded figures",
+          "summary": "Sales rose and inventory tightened while detached prices firmed, lifting the index to 55 &mdash; balanced, slightly favouring sellers."
+        },
+        "hamilton": {
+          "tagline": "Sales are down from last year, but inventory is lower and homes are selling faster, keeping Hamilton balanced with a slight buyer lean.",
+          "score": 45,
+          "label": "Balanced Market",
+          "sublabel": "Mixed conditions, slightly favouring buyers",
+          "note": "Detached sales fell 23.4%, but lower inventory and faster sales held Hamilton at 45: balanced, slightly favouring buyers.",
           "signals": [
             {
               "dir": "down",
@@ -32,221 +246,7 @@
               "dir": "up",
               "arrow": "&uarr;",
               "name": "Competition",
-              "status": "Moderate"
-            }
-          ],
-          "buying": {
-            "headline": "Detached prices are firmer, while townhouse and condo buyers have more room.",
-            "body": "Detached median rose 4.0% to $1,206,000 and homes sold in 29 days, while inventory fell 18.3%. Townhouse and condo prices eased 0.7% to $700,000, with homes taking 36 days to sell. Buyers should compare property types.",
-            "list": [
-              [
-                "Best opportunity",
-                "Townhouse / condo segment"
-              ],
-              [
-                "Watch",
-                "Detached inventory down 18.3%"
-              ],
-              [
-                "Geoff&rsquo;s advice",
-                "Compare property types, and be ready on well-priced detached homes"
-              ]
-            ]
-          },
-          "selling": {
-            "headline": "Detached sellers have firmer prices, but pricing still needs care.",
-            "body": "Detached prices rose 4.0% and supply is tighter at 2.9 months, but detached sales eased 10.1%. Townhouse and condo sellers face a flatter market, with the median down 0.7%. Sellers still need to price carefully.",
-            "list": [
-              [
-                "Strongest advantage",
-                "Higher detached prices and tighter supply"
-              ],
-              [
-                "Watch",
-                "Softer detached sales and flat condo prices"
-              ],
-              [
-                "Geoff&rsquo;s advice",
-                "Price carefully and present the home well"
-              ]
-            ]
-          },
-          "analysis": [
-            "October detached sales eased 10.1% versus October 2025 and inventory fell 18.3%, while the detached median rose 4.0% to $1,206,000 and homes sold in 29 days. Townhouse and condo sales were flat, with a median of $700,000 (down 0.7%) and 36 days on market. Months of supply are 2.9 for detached and 3.9 for townhouse and condo."
-          ],
-          "tables": [
-            {
-              "label": "Detached",
-              "rows": [
-                [
-                  "Median sale price",
-                  "$1,206,000"
-                ],
-                [
-                  "Median price change",
-                  "+4.0%"
-                ],
-                [
-                  "Sales",
-                  "89"
-                ],
-                [
-                  "Sales change",
-                  "&minus;10.1%"
-                ],
-                [
-                  "Months of inventory",
-                  "2.9"
-                ],
-                [
-                  "Months of inventory change",
-                  "&minus;14.7%"
-                ],
-                [
-                  "Average price",
-                  "$1,383,600"
-                ],
-                [
-                  "Average price change",
-                  "+9.7%"
-                ],
-                [
-                  "New listings",
-                  "162"
-                ],
-                [
-                  "New listings change",
-                  "&minus;5.8%"
-                ],
-                [
-                  "Inventory",
-                  "255"
-                ],
-                [
-                  "Inventory change",
-                  "&minus;18.3%"
-                ],
-                [
-                  "Days on market",
-                  "29"
-                ],
-                [
-                  "Days-on-market change",
-                  "&minus;25.6%"
-                ],
-                [
-                  "% of list price received",
-                  "97.5%"
-                ],
-                [
-                  "List-price-received change",
-                  "+0.8%"
-                ]
-              ]
-            },
-            {
-              "label": "Condo / Townhome",
-              "rows": [
-                [
-                  "Median sale price",
-                  "$700,000"
-                ],
-                [
-                  "Median price change",
-                  "&minus;0.7%"
-                ],
-                [
-                  "Sales",
-                  "89"
-                ],
-                [
-                  "Sales change",
-                  "0.0%"
-                ],
-                [
-                  "Months of inventory",
-                  "3.9"
-                ],
-                [
-                  "Months of inventory change",
-                  "&minus;7.1%"
-                ],
-                [
-                  "Average price",
-                  "$719,894"
-                ],
-                [
-                  "Average price change",
-                  "&minus;7.2%"
-                ],
-                [
-                  "New listings",
-                  "162"
-                ],
-                [
-                  "New listings change",
-                  "&minus;21.4%"
-                ],
-                [
-                  "Inventory",
-                  "299"
-                ],
-                [
-                  "Inventory change",
-                  "&minus;13.8%"
-                ],
-                [
-                  "Days on market",
-                  "36"
-                ],
-                [
-                  "Days-on-market change",
-                  "&minus;20.0%"
-                ],
-                [
-                  "% of list price received",
-                  "97.4%"
-                ],
-                [
-                  "List-price-received change",
-                  "+0.6%"
-                ]
-              ]
-            }
-          ],
-          "backdrop": "Based on October 2026 activity &middot; ITSO data current November 2, 2026 &middot; Bank of Canada policy rate at 2.50% (October 28, 2026) &middot; September 2026 inflation 3.1% year over year &middot; October 2026 unemployment 6.7% &middot; Local data compares October 2026 with October 2025 &middot; Percent changes are calculated using rounded figures",
-          "summary": "Detached prices rose and supply tightened while sales eased, moving the index to 53 &mdash; balanced, slightly favouring sellers."
-        },
-        "hamilton": {
-          "tagline": "Sales were lower than last year and prices declined across all property types, but reduced inventory is helping to keep Hamilton in a balanced market.",
-          "score": 45,
-          "label": "Balanced Market",
-          "sublabel": "Slightly buyer favoured",
-          "note": "Lower sales and prices outweighed tighter inventory, leaving a balanced market that slightly favours buyers.",
-          "signals": [
-            {
-              "dir": "down",
-              "arrow": "&darr;",
-              "name": "Inventory",
-              "status": "Tightening"
-            },
-            {
-              "dir": "down",
-              "arrow": "&darr;",
-              "name": "Demand",
-              "status": "Softening"
-            },
-            {
-              "dir": "down",
-              "arrow": "&darr;",
-              "name": "Prices",
-              "status": "Lower"
-            },
-            {
-              "dir": "flat",
-              "arrow": "&harr;",
-              "name": "Competition",
-              "status": "Steady"
+              "status": "Firming"
             },
             {
               "dir": "flat",
@@ -256,26 +256,26 @@
             }
           ],
           "buying": {
-            "headline": "Lower prices and more time to negotiate, but fewer homes to choose from.",
-            "body": "The detached median fell 5.0% to $702,500 and the townhouse and condo median fell 13.4% to $535,000, with sales lower in both segments. Inventory also fell (13.2% detached, 17.2% townhouse and condo), so buyers should weigh lower prices against reduced choice.",
+            "headline": "Prices are flat to lower, but homes are selling faster.",
+            "body": "The detached median held at $733,000 (up 0.3%) and the townhouse and condo median fell 2.3% to $560,500. Inventory fell in both segments, and condos sold in 40 days, 31.0% faster than last year.",
             "list": [
               [
                 "Best opportunity",
-                "Townhouse / condo prices, down 13.4%"
+                "Detached choice, with 4.0 months of supply"
               ],
               [
                 "Watch",
-                "Inventory down in both segments"
+                "Condo inventory down 18.6%"
               ],
               [
                 "Geoff&rsquo;s advice",
-                "Weigh lower prices against reduced choice"
+                "Negotiate on price, but don&rsquo;t wait long on the right home"
               ]
             ]
           },
           "selling": {
-            "headline": "Realistic pricing matters as prices and sales ease.",
-            "body": "Sales were down 5.6% for detached and 12.4% for townhouse and condo, and median prices were lower in both. Reduced inventory is helping support the market, but buyers are watching price closely.",
+            "headline": "Fewer competing listings, but buyers are price-sensitive.",
+            "body": "Detached sales fell 23.4% to 242, while townhouse and condo sales rose 4.3% to 120. Sellers received 96.1% of list price for detached and 96.8% for condos, both slightly lower than last year.",
             "list": [
               [
                 "Strongest advantage",
@@ -283,7 +283,7 @@
               ],
               [
                 "Watch",
-                "Lower prices in both segments"
+                "Slower detached sales"
               ],
               [
                 "Geoff&rsquo;s advice",
@@ -292,7 +292,7 @@
             ]
           },
           "analysis": [
-            "October detached sales fell 5.6% to 304 and the median eased 5.0% to $702,500, with homes selling in 37 days. Townhouse and condo sales fell 12.4% to 120, with a median of $535,000 (down 13.4%) and 48 days on market. Inventory fell in both segments, with 4.4 months of supply for detached and 5.4 for townhouse and condo, helping keep Hamilton balanced."
+            "November detached sales fell 23.4% to 242 and the median rose 0.3% to $733,000, with homes selling in 42 days. Townhouse and condo sales rose 4.3% to 120, with a median of $560,500 (down 2.3%) and 40 days on market. Inventory fell in both segments, with 4.0 months of supply for detached and 4.9 for townhouse and condo, keeping Hamilton balanced."
           ],
           "tables": [
             {
@@ -300,67 +300,67 @@
               "rows": [
                 [
                   "Median sale price",
-                  "$702,500"
+                  "$733,000"
                 ],
                 [
                   "Median price change",
-                  "&minus;5.0%"
+                  "+0.3%"
                 ],
                 [
                   "Sales",
-                  "304"
+                  "242"
                 ],
                 [
                   "Sales change",
-                  "&minus;5.6%"
+                  "&minus;23.4%"
                 ],
                 [
                   "Months of inventory",
-                  "4.4"
+                  "4.0"
                 ],
                 [
                   "Months of inventory change",
-                  "&minus;6.4%"
+                  "&minus;2.4%"
                 ],
                 [
                   "Average price",
-                  "$797,303"
+                  "$810,077"
                 ],
                 [
                   "Average price change",
-                  "&minus;7.3%"
+                  "+0.3%"
                 ],
                 [
                   "New listings",
-                  "677"
+                  "491"
                 ],
                 [
                   "New listings change",
-                  "&minus;14.0%"
+                  "&minus;14.2%"
                 ],
                 [
                   "Inventory",
-                  "1,319"
+                  "1,176"
                 ],
                 [
                   "Inventory change",
-                  "&minus;13.2%"
+                  "&minus;11.6%"
                 ],
                 [
                   "Days on market",
-                  "37"
+                  "42"
                 ],
                 [
                   "Days-on-market change",
-                  "&minus;5.7%"
+                  "&minus;10.6%"
                 ],
                 [
                   "% of list price received",
-                  "96.5%"
+                  "96.1%"
                 ],
                 [
                   "List-price-received change",
-                  "&minus;0.7%"
+                  "&minus;0.6%"
                 ]
               ]
             },
@@ -369,11 +369,11 @@
               "rows": [
                 [
                   "Median sale price",
-                  "$535,000"
+                  "$560,500"
                 ],
                 [
                   "Median price change",
-                  "&minus;13.4%"
+                  "&minus;2.3%"
                 ],
                 [
                   "Sales",
@@ -381,65 +381,65 @@
                 ],
                 [
                   "Sales change",
-                  "&minus;12.4%"
+                  "+4.3%"
                 ],
                 [
                   "Months of inventory",
-                  "5.4"
+                  "4.9"
                 ],
                 [
                   "Months of inventory change",
-                  "&minus;6.9%"
+                  "&minus;12.5%"
                 ],
                 [
                   "Average price",
-                  "$536,375"
+                  "$536,019"
                 ],
                 [
                   "Average price change",
-                  "&minus;11.5%"
+                  "&minus;2.6%"
                 ],
                 [
                   "New listings",
-                  "318"
+                  "238"
                 ],
                 [
                   "New listings change",
-                  "&minus;18.3%"
+                  "&minus;7.0%"
                 ],
                 [
                   "Inventory",
-                  "723"
+                  "660"
                 ],
                 [
                   "Inventory change",
-                  "&minus;17.2%"
+                  "&minus;18.6%"
                 ],
                 [
                   "Days on market",
-                  "48"
+                  "40"
                 ],
                 [
                   "Days-on-market change",
-                  "&minus;4.3%"
+                  "&minus;31.0%"
                 ],
                 [
                   "% of list price received",
-                  "97.5%"
+                  "96.8%"
                 ],
                 [
                   "List-price-received change",
-                  "+0.3%"
+                  "&minus;0.2%"
                 ]
               ]
             }
           ],
-          "backdrop": "Based on October 2026 activity &middot; ITSO data current November 2, 2026 &middot; Bank of Canada policy rate at 2.50% (October 28, 2026) &middot; September 2026 inflation 3.1% year over year &middot; October 2026 unemployment 6.7% &middot; Local data compares October 2026 with October 2025 &middot; Percent changes are calculated using rounded figures",
-          "summary": "Sales and prices eased in both segments while inventory fell, moving the index to 45 &mdash; balanced, slightly favouring buyers."
+          "backdrop": "Based on November 2026 activity &middot; ITSO data current December 2, 2026 &middot; Bank of Canada policy rate at 2.50% (October 28, 2026) &middot; October 2026 inflation 3.1% year over year &middot; November 2026 unemployment 6.4% &middot; Local data compares November 2026 with November 2025 &middot; Percent changes are calculated using rounded figures",
+          "summary": "Detached sales fell sharply while inventory tightened and homes sold faster, holding the index at 45 &mdash; balanced, slightly favouring buyers."
         }
       },
-      "dataLabel": "October 2026",
-      "published": "2026-11-11"
+      "dataLabel": "November 2026",
+      "published": "2026-12-07"
     }
   ]
 }
