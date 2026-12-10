@@ -757,6 +757,13 @@ body.sr-page .sr-optin__box {
   color: rgba(17, 29, 51, 0.66);
 }
 
+/* Two markets in one ledger: Burlington, then Hamilton */
+.sr-ledger__market + .sr-ledger__market {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--sr-hair);
+}
+
 .sr-ledger__gap {
   margin: 24px 0 18px;
   padding-top: 18px;
